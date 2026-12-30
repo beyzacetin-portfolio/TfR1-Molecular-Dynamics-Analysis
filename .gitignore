@@ -219,5 +219,16 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# Molecular dynamics files
+*.dcd
+*.xtc
+*.trr
+*.nc
+*.gro
+*.log
+
+# Local simulation outputs
+MDAnalysis_trajectory.dcd
+
 # Streamlit
 .streamlit/secrets.toml
